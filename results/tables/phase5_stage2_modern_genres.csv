@@ -1,0 +1,8 @@
+﻿subcorpus,total_hits,ditrans_hits,verbs_matched,n_pred_A,n_pred_AB,n_pred_B,auto_ab_shared_sym_pct,putting_shared_b_pct,removal_shared_min_pct
+news,1137,210,85,34,24,10,90.0,78.3,18.2
+literary_original,571,133,84,30,15,12,64.3,58.3,25.0
+literary_translated,528,119,93,46,12,9,88.9,71.4,50.0
+kneset,1094,163,75,30,21,2,62.5,73.3,20.0
+medical,684,71,66,32,11,6,50.0,50.0,14.3
+blogs,612,108,83,27,19,7,58.3,64.3,12.5
+tapuz,772,114,83,27,16,9,75.0,75.0,14.3

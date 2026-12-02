@@ -1,0 +1,13 @@
+﻿group,verbs_with_both_pp,all_top_prep_identical_pct,all_shared_sym_b_or_min_pct,auto_ab_with_both_pp,auto_ab_top_prep_identical_pct,auto_ab_shared_sym_pct,gold_ab_with_both_pp,gold_ab_top_prep_identical_pct,gold_ab_shared_sym_pct,putting_shared_b_pct,removal_shared_min_pct,occ_put_frameA_b_pct,occ_put_frameB_b_pct,occ_rem_frameA_min_pct,occ_rem_frameB_min_pct
+Mikra,71,31.0,70.4,52,32.7,69.2,14,35.7,71.4,58.7,43.2,25.6,84.2,17.9,27.3
+Hazal,65,53.8,78.5,53,54.7,81.1,13,53.8,69.2,68.2,51.5,42.6,76.9,34.5,30.8
+Medieval,81,50.6,77.8,65,58.5,80.0,17,52.9,70.6,71.4,46.7,35.8,65.0,33.0,32.6
+Haskala,81,46.9,82.7,70,45.7,84.3,21,52.4,76.2,78.8,47.6,38.8,73.9,27.2,26.8
+Modern,61,60.7,85.2,43,58.1,83.7,14,64.3,85.7,85.4,41.4,63.0,85.2,22.2,40.0
+Modern/news,27,81.5,81.5,20,85.0,90.0,4,75.0,75.0,78.3,18.2,88.9,83.3,14.3,75.0
+Modern/literary_original,17,52.9,64.7,14,57.1,64.3,4,75.0,75.0,58.3,25.0,100.0,85.7,26.7,60.0
+Modern/literary_translated,12,41.7,75.0,9,44.4,88.9,2,0.0,50.0,71.4,50.0,40.0,66.7,21.4,25.0
+Modern/kneset,20,65.0,65.0,16,56.2,62.5,3,33.3,33.3,73.3,20.0,25.0,100.0,20.0,20.0
+Modern/medical,9,22.2,44.4,8,25.0,50.0,4,50.0,50.0,50.0,14.3,50.0,0.0,29.4,44.4
+Modern/blogs,17,52.9,64.7,12,66.7,58.3,2,100.0,100.0,64.3,12.5,75.0,100.0,28.6,0.0
+Modern/tapuz,15,53.3,73.3,12,58.3,75.0,3,66.7,100.0,75.0,14.3,71.4,100.0,12.5,12.5

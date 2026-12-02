@@ -1,0 +1,154 @@
+﻿dd_id,dd_lemma,dd_gloss,dd_paper_class,dd_cluster,dd_template,dd_direction,n_total,n_ditrans,n_frame_a,n_frame_b,n_ambig,p_frame_b,pred_class,pred_cluster,n_pp_a,n_pp_b,top_prep_a,top_prep_b,preps_a_top3,preps_b_top3,has_both_pp,top_prep_identical,shared_b,shared_min,shared_sym_prep,shared_any_prep
+1,הרים,raise,A,A/(B),Causative,putting,38,9,6,3,22,0.333,A/B,A/(B),7,3,מן,מן,מן:4;על:2;סביב:1,מן:1;סביב:1;ב:1,True,True,False,True,True,True
+2,העלה,bring up,A,A/(B),Causative,both,295,81,70,9,145,0.114,A,A/(B),118,7,מן,ב,מן:51;על:32;אל:20,ב:4;מן:2;על:1,True,False,True,True,True,True
+3,הוריד,bring down,A,A/(B),Causative,both,43,15,8,7,24,0.467,A/B,A/(B),10,6,אל,ב,אל:6;ב:2;מן:1,ב:4;מן:2,True,False,True,True,True,True
+4,הביא,bring in,A,A/(B),Causative,both,1149,209,187,26,553,0.122,A,A/(B),499,24,אל,ב,אל:334;על:43;מן:31,ב:17;מן:5;על:2,True,False,True,True,True,True
+5,הגיש,bring,A,A/(B),Causative,putting,21,5,5,0,9,0.0,A,A/(B),10,0,אל,,אל:6;על:2;ב:1,,False,False,False,False,False,False
+6,הטיל,cast,A,A/(B),Causative,both,10,4,3,0,7,0.0,A,A/(B),3,0,ב,,ב:1;אל:1;על:1,,False,False,False,False,False,False
+7,הקים,raise,A,A/(B),Causative,putting,133,17,12,6,92,0.333,A/B,A/(B),17,6,על,ב,על:6;אל:4;ב:4,ב:3;מן:2;על:1,True,False,True,True,True,True
+8,הניח,let rest/let stay,A,A/(B),Causative,putting,93,19,19,0,60,0.0,A,A/(B),28,1,ב,ב,ב:14;אל:3;לפני:3,ב:1,True,True,True,False,True,True
+9,השאיר,let remain,A,A/(B),Causative,putting,39,12,12,0,14,0.0,A,A/(B),14,0,ב,,ב:10;עד:2;אחרי:1,,False,False,False,False,False,False
+10,הפיץ,scatter,A,A/(B),Causative,both,7,3,3,0,4,0.0,A,A/(B),3,0,ב,,ב:2;על:1,,False,False,False,False,False,False
+11,העמיד,station,A,A/(B),Causative,putting,107,20,14,6,64,0.3,A/B,A/(B),29,7,לפני,על,לפני:12;ב:10;על:3,על:3;ב:2;מן:2,True,False,True,True,True,True
+12,הציב,position,A,A/(B),Causative,putting,11,3,2,2,7,0.5,A/B,A/(B),2,1,ב,ב,ב:2,ב:1,True,True,True,False,True,True
+13,הציג,set,A,A/(B),Causative,putting,10,6,5,1,4,0.167,A,A/(B),5,1,אצל,ב,אצל:1;מן:1;ב:1,ב:1,True,False,True,False,True,True
+14,הטביע,sink,A,A/(B),Causative,putting,3,1,1,0,2,0.0,A,A/(B),1,0,ב,,ב:1,,False,False,False,False,False,False
+15,הושיב,seat,A,A/(B),Causative,putting,11,0,2,1,8,0.333,A/B,A/(B),2,0,בקרב,,בקרב:1;ב:1,,False,False,False,False,False,False
+17,הדביק,cling/join,A,A/(B),Causative,putting,9,1,3,0,6,0.0,A,A/(B),3,0,אל,,אל:2;אחרי:1,,False,False,False,False,False,False
+18,החביא,hide,A,A/(B),Causative,putting,7,1,1,0,6,0.0,A,A/(B),1,0,ב,,ב:1,,False,False,False,False,False,False
+19,הסתיר,hide,A,A/(B),Causative,putting,27,13,4,8,14,0.667,A/B,A/(B),4,8,מן,מן,מן:4,מן:7;ב:1,True,True,False,True,True,True
+21,הניס,chase,A,A/(B),Causative,removal,1,1,1,0,0,0.0,A,A/(B),1,0,אל,,אל:1,,False,False,False,False,False,False
+22,האביד,make extinct,A,A/(B),Causative,removal,8,3,1,1,6,0.5,A/B,A/(B),1,1,מן,על,מן:1,על:1,True,False,False,False,False,False
+23,הבדיל,separate,A,A/(B),Causative,removal,27,5,4,1,17,0.2,A/B,A/(B),5,4,מן,בין,מן:3;אל:1;מעם:1,בין:3;ב:1,True,False,False,False,False,False
+24,החסיר,omit,A,A/(B),Causative,removal,1,0,0,0,1,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+25,העביר,pass/take out,A,A/(B),Causative,both,53,19,13,6,27,0.316,A/B,A/(B),15,8,ב,ב,ב:7;מן:3;על:2,ב:6;מן:1;על:1,True,True,True,True,True,True
+27,העתיק,move away,A,A/(B),Causative,removal,5,1,1,0,4,0.0,A,A/(B),1,0,מן,,מן:1,,False,False,False,False,False,False
+28,הגלה,deport,A,A/(B),Causative,both,2,0,0,0,2,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+29,השליך,throw away,A,A/(B),Causative,both,144,43,35,6,65,0.146,A,A/(B),68,5,תחת,ב,תחת:18;אל:17;על:12,ב:3;מן:2,True,False,True,True,True,True
+30,הדיח,expel/drive away,A,A/(B),Causative,both,19,2,2,0,17,0.0,A,A/(B),2,0,על,,על:2,,False,False,False,False,False,False
+31,הוציא,bring out,A,A/(B),Causative,both,249,100,93,5,107,0.051,A,A/(B),111,7,מן,ב,מן:78;אל:23;מתוך:3,ב:4;מן:3,True,False,True,True,True,True
+32,הכרית,cut off,A,A/(B),Causative,removal,3,1,1,0,2,0.0,A,A/(B),1,0,מן,,מן:1,,False,False,False,False,False,False
+33,הרחיק,remove,A,A/(B),Causative,removal,27,6,5,0,19,0.0,A,A/(B),7,1,מן,ב,מן:3;על:2;מעל:1,ב:1,True,False,True,False,True,True
+35,הפיל,make fall,A,A/(B),Causative,removal,54,8,6,2,29,0.25,A/B,A/(B),9,3,מן,על,מן:3;לפני:2;ב:1,על:2;ב:1,True,False,True,False,True,True
+36,הטה,divert,A,A/(B),Causative,both,90,20,14,8,49,0.364,A/B,A/(B),23,8,אל,ב,אל:10;על:8;אחרי:3,ב:5;על:3,True,False,False,False,False,True
+37,הסב,turn,A,A/(B),Causative,both,38,10,7,3,23,0.3,A/B,A/(B),9,1,אל,מן,אל:4;מן:3;מעל:1,מן:1,True,False,False,True,True,True
+38,הסיע,bring/move away,A,A/(B),Causative,removal,2,1,2,0,0,0.0,A,A/(B),1,0,על,,על:1,,False,False,False,False,False,False
+40,שכן,make dwell,A,A/(B),Intensive,putting,17,2,7,1,9,0.125,A,A/(B),7,0,ב,,ב:5;מן:1;על:1,,False,False,False,False,False,False
+41,קבץ,collect,A,A/(B),Intensive,both,42,5,3,5,29,0.625,A/B,A/(B),6,2,אל,מן,אל:5;מן:1,מן:2,True,False,False,True,True,True
+42,פזר,scatter,A,A/(B),Intensive,putting,27,3,3,4,20,0.571,A/B,A/(B),1,3,אחרי,ב,אחרי:1,ב:3,True,False,False,False,False,False
+44,נתק,tear/disconnect,A,A/(B),Intensive,removal,29,1,2,3,24,0.6,A/B,A/(B),2,2,מן,על,מן:1;ב:1,על:1;ב:1,True,False,True,False,True,True
+45,בלע,swallow/destroy,A,A/(B),Intensive,removal,24,0,2,2,20,0.5,A/B,A/(B),1,0,אל,,אל:1,,False,False,False,False,False,False
+46,מלט,rescue,A,A/(B),Intensive,removal,77,14,9,4,56,0.308,A/B,A/(B),14,4,מן,ב,מן:5;ב:4;אל:3,ב:2;מן:2,True,False,True,True,True,True
+47,פלט,save,A,A/(B),Intensive,removal,17,1,3,0,14,0.0,A,A/(B),2,0,ב,,ב:1;מן:1,,False,False,False,False,False,False
+48,גרש,drive out,A,A/(B),Intensive,removal,110,12,9,8,78,0.471,A/B,A/(B),13,3,מן,מן,מן:7;על:2;אל:1,מן:2;ב:1,True,True,True,True,True,True
+50,נשל,dislodge,A,A/(B),Intensive,removal,1,0,0,0,1,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+51,אסר,bind/harness,A,A/(B),Simple,putting,49,4,3,2,42,0.4,A/B,A/(B),4,1,ב,על,ב:3;אל:1,על:1,True,False,False,False,False,False
+52,אצר,gather/store up,A,A/(B),Simple,putting,14,0,1,1,12,0.5,A/B,A/(B),0,0,,,,,False,False,False,False,False,False
+53,גלל,roll,A,A/(B),Simple,putting,3,2,2,0,1,0.0,A,A/(B),2,0,על,,על:2,,False,False,False,False,False,False
+55,זרק,toss/sprinkle,A,A/(B),Simple,both,27,7,6,1,10,0.143,A,A/(B),11,1,על,מן,על:11,מן:1,True,False,False,False,False,False
+56,טבל,dip,A,A/(B),Simple,putting,10,3,0,5,5,1.0,B,B,0,5,,ב,,ב:5,False,False,False,False,False,False
+57,טמן,hide,A,A/(B),Simple,putting,8,3,1,3,2,0.75,B,B,1,3,ב,ב,ב:1,ב:3,True,True,True,False,True,True
+58,יצק,pour,A,A/(B),Simple,putting,37,11,11,0,19,0.0,A,A/(B),17,1,על,מן,על:9;אל:4;ב:3,מן:1,True,False,False,False,False,False
+59,לחץ,push,A,A/(B),Simple,putting,9,3,2,1,6,0.333,A/B,A/(B),2,1,אל,ב,אל:1;מן:1,ב:1,True,False,False,False,False,False
+60,מרח,spread,A,A/(B),Simple,putting,2,0,0,2,0,1.0,B,B,0,2,,ב,,ב:2,False,False,False,False,False,False
+61,נטע,plant,A,A/(B),Simple,putting,23,1,3,2,18,0.4,A/B,A/(B),2,0,ב,,ב:2,,False,False,False,False,False,False
+62,נטש,abandon,A,A/(B),Simple,putting,19,1,4,4,11,0.5,A/B,A/(B),3,0,ב,,ב:3,,False,False,False,False,False,False
+63,נפח,blow,A,A/(B),Simple,putting,4,0,0,1,3,1.0,B,B,0,1,,ב,,ב:1,False,False,False,False,False,False
+64,נסך,pour,A,A/(B),Simple,putting,5,1,1,1,3,0.5,A/B,A/(B),1,1,על,ב,על:1,ב:1,True,False,False,False,False,False
+65,נתן,put/give,A,A/(B),Simple,putting,1340,274,199,92,782,0.316,A/B,A/(B),266,68,ב,ב,ב:115;על:60;לפני:29,ב:42;מן:15;על:10,True,True,True,True,True,True
+67,עזב,leave,A,A/(B),Simple,putting,108,6,6,3,74,0.333,A/B,A/(B),8,2,ב,מן,ב:3;אל:3;מן:1,מן:1;ב:1,True,False,True,True,True,True
+68,פרש,stretch out,A,A/(B),Simple,putting,27,7,6,1,16,0.143,A,A/(B),9,1,על,על,על:4;לפני:2;ב:1,על:1,True,True,False,False,False,True
+70,צרר,wrap,A,A/(B),Simple,putting,5,2,2,0,3,0.0,A,A/(B),2,0,ב,,ב:1;על:1,,False,False,False,False,False,False
+71,קבר,bury,A,A/(B),Simple,putting,88,14,11,2,45,0.154,A,A/(B),40,3,ב,ב,ב:32;אל:2;מן:2,ב:2;מן:1,True,True,True,True,True,True
+73,קשר,tie,A,A/(B),Simple,putting,22,7,5,0,10,0.0,A,A/(B),9,0,על,,על:5;אל:2;עד:1,,False,False,False,False,False,False
+74,שלח,send,A,A/(B),Simple,putting,587,166,131,36,358,0.216,A/B,A/(B),174,24,אל,ב,אל:90;ב:33;מן:17,ב:16;מן:5;על:2,True,False,True,True,True,True
+75,תלה,hang,A,A/(B),Simple,putting,20,8,5,3,9,0.375,A/B,A/(B),5,3,ב,על,ב:2;על:2;אחרי:1,על:2;ב:1,True,False,True,False,True,True
+76,תקע,drive in,A,A/(B),Simple,putting,40,10,4,2,27,0.333,A/B,A/(B),10,3,ב,ב,ב:9;מעל:1,ב:2;מן:1,True,True,True,False,True,True
+77,גנב,steal,A,A/(B),Simple,removal,17,2,2,2,12,0.5,A/B,A/(B),3,0,מן,,מן:2;מעם:1,,False,False,False,False,False,False
+78,גרע,take/lessen,A,A/(B),Simple,removal,6,1,2,0,4,0.0,A,A/(B),1,0,ב,,ב:1,,False,False,False,False,False,False
+81,חבל,seize a pledge,A,A/(B),Simple,removal,16,1,3,1,12,0.25,A/B,A/(B),1,1,עד,על,עד:1,על:1,True,False,False,False,False,False
+82,חלץ,withdraw/bare,A,A/(B),Simple,removal,5,0,0,0,5,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+83,כרת,cut off,A,A/(B),Simple,removal,66,5,2,6,49,0.75,B,B,5,5,מן,ב,מן:2;מתוך:1;ב:1,ב:3;על:1;מן:1,True,False,True,True,True,True
+84,לקח,take,A,A/(B),Simple,removal,415,63,50,16,270,0.242,A/B,A/(B),60,24,מן,מן,מן:22;ב:14;מאת:6,מן:19;ב:5,True,True,True,True,True,True
+85,לקט,gather,A,A/(B),Simple,removal,18,4,4,0,11,0.0,A,A/(B),5,0,מן,,מן:2;עד:1;ב:1,,False,False,False,False,False,False
+86,מלק,pinch off,A,A/(B),Simple,removal,1,0,0,0,1,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+87,מצה,wring/drain,A,A/(B),Simple,both,2,0,0,0,2,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+90,נשא,bring/carry,A,A/(B),Simple,removal,251,52,41,13,160,0.241,A/B,A/(B),48,12,אל,ב,אל:14;על:10;ב:9,ב:11;מתוך:1,True,False,True,False,True,True
+91,פדה,buy out/redeem,A,A/(B),Simple,removal,12,0,0,3,9,1.0,B,B,0,1,,ב,,ב:1,False,False,False,False,False,False
+92,קבץ,collect,A,A/(B),Simple,both,7,1,2,0,5,0.0,A,A/(B),1,0,אל,,אל:1,,False,False,False,False,False,False
+93,קטף,collect/pluck,A,A/(B),Simple,removal,2,0,1,0,1,0.0,A,A/(B),1,0,ב,,ב:1,,False,False,False,False,False,False
+94,שאב,draw water,A,A/(B),Simple,removal,4,1,1,1,2,0.5,A/B,A/(B),1,1,מן,ב,מן:1,ב:1,True,False,False,False,False,False
+95,שלף,pull off,A,A/(B),Simple,removal,17,1,14,1,2,0.067,A,A/(B),1,0,מן,,מן:1,,False,False,False,False,False,False
+96,שפך,spill,A,A/(B),Simple,removal,57,17,12,6,19,0.333,A/B,A/(B),18,7,על,ב,על:6;אל:6;לפני:2,ב:5;על:2,True,False,True,False,True,True
+97,הלביש,clothe,A/B,A/(B),Causative,putting,22,3,4,1,17,0.2,A/B,A/(B),1,1,ב,מן,ב:1,מן:1,True,False,False,False,False,False
+98,הזה,sprinkle,A/B,A/(B),Causative,putting,2,1,1,0,1,0.0,A,A/(B),1,0,על,,על:1,,False,False,False,False,False,False
+99,המטיר,rain upon,A/B,A/(B),Causative,putting,5,0,4,0,1,0.0,A,A/(B),3,0,על,,על:3,,False,False,False,False,False,False
+100,הסיר,remove,A/B,A/(B),Causative,removal,118,36,28,7,68,0.2,A/B,A/(B),30,8,מן,ב,מן:9;מעל:8;על:8,ב:4;מן:4,True,False,False,True,True,True
+101,הפשיט,strip,A/B,A/(B),Causative,removal,2,0,0,0,2,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+102,הריק,empty,A/B,A/(B),Causative,removal,3,2,2,0,1,0.0,A,A/(B),2,0,אחרי,,אחרי:1;על:1,,False,False,False,False,False,False
+103,הקצה,scrape off,A/B,A/(B),Causative,removal,2,1,0,2,0,1.0,B,B,0,1,,ב,,ב:1,False,False,False,False,False,False
+104,מלא,fill,A/B,A/(B),Intensive,putting,120,13,5,19,61,0.792,B,B,9,8,אחרי,ב,אחרי:3;ב:3;על:2,ב:7;מן:1,True,False,True,False,True,True
+105,גלח,shave,A/B,A/(B),Intensive,removal,12,0,0,0,12,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+106,חטא,purify,A/B,A/(B),Intensive,removal,141,6,4,2,126,0.333,A/B,A/(B),6,4,ב,ב,ב:2;אחרי:1;אל:1,ב:4,True,True,True,False,True,True
+107,נקה,acquit/clean,A/B,A/(B),Intensive,removal,22,0,3,0,19,0.0,A,A/(B),2,0,תחת,,תחת:1;עד:1,,False,False,False,False,False,False
+108,כבס,wash,A/B,A/(B),Intensive,removal,30,2,1,1,28,0.5,A/B,A/(B),1,1,מן,ב,מן:1,ב:1,True,False,False,False,False,False
+109,פנה,clear,A/B,A/(B),Intensive,removal,94,5,4,1,57,0.2,A/B,A/(B),32,1,אל,מן,אל:26;לפני:2;מן:2,מן:1,True,False,False,True,True,True
+110,שלח,send,A/B,A/(B),Intensive,both,41,13,13,0,24,0.0,A,A/(B),17,0,אל,,אל:9;ב:4;לפני:2,,False,False,False,False,False,False
+111,אסף,gather,A/B,A/(B),Simple,both,99,15,13,5,64,0.278,A/B,A/(B),24,3,אל,ב,אל:19;מן:2;ב:2,ב:3,True,False,True,False,True,True
+112,זרע,sow,A/B,A/(B),Simple,putting,21,0,7,2,12,0.222,A/B,A/(B),3,0,ב,,ב:2;אחרי:1,,False,False,False,False,False,False
+113,חבש,wrap,A/B,A/(B),Simple,putting,16,0,1,0,15,0.0,A,A/(B),0,0,,,,,False,False,False,False,False,False
+114,טח,plaster,A/B,A/(B),Simple,putting,9,0,0,1,8,1.0,B,B,0,1,,ב,,ב:1,False,False,False,False,False,False
+115,ירה,shoot,A/B,A/(B),Simple,putting,17,0,3,1,13,0.25,A/B,A/(B),2,0,ב,,ב:2,,False,False,False,False,False,False
+116,משח,anoint,A/B,A/(B),Simple,putting,40,8,5,2,28,0.286,A/B,A/(B),6,3,על,ב,על:2;מן:1;תחת:1,ב:3,True,False,False,False,False,False
+118,עמס,load,A/B,A/(B),Simple,putting,2,0,0,0,2,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+120,שם,put,A/B,A/(B),Simple,putting,81,19,16,6,41,0.273,A/B,A/(B),24,3,ב,ב,ב:9;על:6;לפני:3,ב:2;בתוך:1,True,True,True,False,True,True
+121,שת,set,A/B,A/(B),Simple,putting,2,0,1,0,1,0.0,A,A/(B),0,0,,,,,False,False,False,False,False,False
+123,בזז,plunder,A/B,A/(B),Simple,removal,4,0,1,0,3,0.0,A,A/(B),0,0,,,,,False,False,False,False,False,False
+124,בצר,gather grapes,A/B,A/(B),Simple,removal,8,1,2,1,5,0.333,A/B,A/(B),2,0,מאת,,מאת:1;עד:1,,False,False,False,False,False,False
+125,גזז,shear,A/B,A/(B),Simple,removal,2,0,0,0,2,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+126,גזל,rob,A/B,A/(B),Simple,removal,14,0,3,1,10,0.25,A/B,A/(B),0,1,,ב,,ב:1,False,False,False,False,False,False
+127,חשך,spare,A/B,A/(B),Simple,removal,12,4,3,1,8,0.25,A/B,A/(B),3,1,ב,מן,ב:2;מן:1,מן:1,True,False,False,True,True,True
+128,חשף,bare,A/B,A/(B),Simple,removal,7,1,1,0,6,0.0,A,A/(B),1,0,על,,על:1,,False,False,False,False,False,False
+129,ינק,suck,A/B,A/(B),Simple,removal,13,1,2,0,11,0.0,A,A/(B),1,0,מן,,מן:1,,False,False,False,False,False,False
+130,ירש,get/inherit,A/B,A/(B),Simple,removal,53,3,3,15,35,0.833,B,B,3,0,מן,,מן:2;על:1,,False,False,False,False,False,False
+131,מחה,wipe,A/B,A/(B),Simple,removal,11,0,2,0,9,0.0,A,A/(B),0,0,,,,,False,False,False,False,False,False
+132,מנע,withhold,A/B,A/(B),Simple,removal,31,9,4,5,21,0.556,A/B,A/(B),4,4,מן,מן,מן:3;אל:1,מן:3;ב:1,True,True,False,True,True,True
+133,מרט,pluck,A/B,A/(B),Simple,removal,5,0,0,0,5,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+134,עצר,stop,A/B,A/(B),Simple,removal,32,6,5,1,19,0.167,A,A/(B),5,3,על,ב,על:3;ב:1;לפני:1,ב:2;על:1,True,False,True,False,True,True
+135,עשק,exploit,A/B,A/(B),Simple,removal,17,1,2,1,14,0.333,A/B,A/(B),1,0,מן,,מן:1,,False,False,False,False,False,False
+136,פרק,rescue/unload,A/B,A/(B),Simple,removal,4,0,0,0,4,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+137,קצר,harvest,A/B,A/(B),Simple,removal,10,2,1,3,6,0.75,B,B,0,1,,ב,,ב:1,False,False,False,False,False,False
+138,רחץ,wash,A/B,A/(B),Simple,removal,10,2,2,3,5,0.6,A/B,A/(B),2,3,ב,ב,ב:1;מן:1,ב:3,True,True,True,False,True,True
+139,רפא,heal/cure,A/B,A/(B),Simple,removal,39,2,4,2,33,0.333,A/B,A/(B),1,1,על,על,על:1,על:1,True,True,False,False,False,True
+140,שטף,flow over/rinse,A/B,A/(B),Simple,removal,5,0,1,1,3,0.5,A/B,A/(B),0,1,,ב,,ב:1,False,False,False,False,False,False
+141,שדד,rob/devastate,A/B,A/(B),Simple,removal,31,1,4,4,23,0.5,A/B,A/(B),3,0,ב,,ב:1;מן:1;אל:1,,False,False,False,False,False,False
+142,האכיל,feed,B,B,Causative,putting,22,3,1,3,15,0.75,B,B,2,2,ב,מן,ב:2,מן:2,True,False,False,False,False,False
+143,השקה,water,B,B,Causative,putting,13,3,1,3,6,0.75,B,B,2,2,לפני,מן,לפני:2,מן:2,True,False,False,False,False,False
+144,הנעיל,put footwear on someone,B,B,Causative,putting,1,0,0,0,1,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+146,צפה,overlay/coat,B,B,Intensive,putting,38,1,9,3,26,0.25,A/B,A/(B),4,1,עד,על,עד:2;ב:1;אל:1,על:1,True,False,False,False,False,False
+147,קרה,roof with beams,B,B,Intensive,putting,8,0,0,1,7,1.0,B,B,0,0,,,,,False,False,False,False,False,False
+148,כסה,cover,B,B,Intensive,putting,74,6,4,2,48,0.333,A/B,A/(B),5,1,על,ב,על:3;ב:1;מן:1,ב:1,True,False,True,False,True,True
+149,עטר,crown,B,B,Intensive,putting,2,0,1,0,1,0.0,A,A/(B),1,0,אל,,אל:1,,False,False,False,False,False,False
+151,גשם,rain,B,B,Intensive,putting,1,0,0,0,1,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+152,ישב,populate,B,B,Intensive,putting,96,35,25,6,45,0.194,A,A/(B),43,6,ב,ב,ב:31;על:6;אל:2,ב:4;מן:2,True,True,True,False,True,True
+154,סקל,hurl stones/clear of stones,B,B,Intensive,both,11,3,0,3,8,1.0,B,B,0,3,,ב,,ב:3,False,False,False,False,False,False
+155,שרש,take/lose root,B,B,Intensive,both,3,1,1,1,1,0.5,A/B,A/(B),1,1,אל,ב,אל:1,ב:1,True,False,False,False,False,False
+156,טמא,defile,B,B,Intensive,putting,83,4,3,1,68,0.25,A/B,A/(B),5,1,ב,ב,ב:4;אחרי:1,ב:1,True,True,True,False,True,True
+157,טהר,cleanse/purify,B,B,Intensive,removal,23,0,0,3,20,1.0,B,B,0,0,,,,,False,False,False,False,False,False
+158,קדש,sanctify/cleanse,B,B,Intensive,removal,71,6,4,4,58,0.5,A/B,A/(B),4,2,על,ב,על:2;בתוך:1;ב:1,ב:2,True,False,True,False,True,True
+159,חסר,deprive,B,B,Intensive,removal,8,1,1,1,6,0.5,A/B,A/(B),0,1,,מן,,מן:1,False,False,False,False,False,False
+160,אזר,gird,B,B,Simple,putting,12,1,3,1,8,0.25,A/B,A/(B),2,1,אחרי,ב,אחרי:1;ב:1,ב:1,True,False,True,False,True,True
+161,גדר,fence up,B,B,Simple,putting,1,0,0,0,1,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+162,חגר,gird,B,B,Simple,putting,19,5,4,3,11,0.429,A/B,A/(B),4,2,ב,ב,ב:3;על:1,ב:2,True,True,True,False,True,True
+163,טען,load,B,B,Simple,putting,1,0,0,0,1,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+165,כפר,tar,B,B,Simple,putting,61,0,6,5,50,0.455,A/B,A/(B),6,2,על,מן,על:4;ב:1;אל:1,מן:2,True,False,False,False,False,False
+166,נעל,put on footwear,B,B,Simple,putting,7,1,1,0,6,0.0,A,A/(B),1,0,אחרי,,אחרי:1,,False,False,False,False,False,False
+168,סבב,surround,B,B,Simple,putting,27,2,8,8,11,0.5,A/B,A/(B),8,1,ב,ב,ב:3;מן:2;אל:2,ב:1,True,True,True,False,True,True
+170,סתם,shut/obstruct,B,B,Simple,putting,5,0,0,0,5,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+171,עדה,adorn,B,B,Simple,putting,1,0,0,0,1,,Insufficient,Insufficient,0,0,,,,,False,False,False,False,False,False
+172,עטה,mantle,B,B,Simple,putting,2,0,0,1,1,1.0,B,B,0,0,,,,,False,False,False,False,False,False
+174,שך,hedge,B,B,Simple,putting,1,1,1,0,0,0.0,A,A/(B),1,0,ב,,ב:1,,False,False,False,False,False,False
+175,גמל,wean,B,B,Simple,removal,22,1,5,0,17,0.0,A,A/(B),3,0,ב,,ב:2;על:1,,False,False,False,False,False,False
+176,זמר,prune,B,B,Simple,removal,23,2,1,1,21,0.5,A/B,A/(B),1,1,ב,ב,ב:1,ב:1,True,True,True,False,True,True
+177,זר,squeeze,B,B,Simple,removal,1,0,1,0,0,0.0,A,A/(B),0,0,,,,,False,False,False,False,False,False
+178,שחט,squeeze,B,B,Simple,removal,51,15,14,1,32,0.067,A,A/(B),18,1,אל,ב,אל:6;לפני:5;ב:3,ב:1,True,False,True,False,True,True

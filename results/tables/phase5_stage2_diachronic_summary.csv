@@ -1,0 +1,6 @@
+﻿period,total_hits,ditrans_hits,verbs_matched,verbs_classified,n_pred_A,n_pred_AB,n_pred_B,pct_frame_A_occ,agree_dd_3class_pct,agree_dd_2cluster_pct,auto_ab_shared_sym_pct,putting_shared_b_pct,removal_shared_min_pct
+Mikra,8320,1603,153,135,52,66,17,77.1,43.0,78.5,69.2,58.7,43.2
+Hazal,10306,1362,146,119,38,67,14,76.1,36.1,76.5,81.1,68.2,51.5
+Medieval,9855,1533,153,129,42,71,16,74.5,32.6,73.6,80.0,71.4,46.7
+Haskala,6688,1636,153,130,33,76,21,72.0,32.3,73.1,84.3,78.8,47.6
+Modern,5398,918,133,102,45,50,7,76.8,43.1,84.3,83.7,85.4,41.4
