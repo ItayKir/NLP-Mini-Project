@@ -1,0 +1,3 @@
+﻿corpus,total_unique_verbs,eligible_verbs_freq10,n_non_locative,n_frame_A,n_alternating_AB,n_frame_B,n_new_non_dd_AB,new_AB_shared_sym_pct,new_AB_shared_b_pct,new_AB_shared_min_pct,new_AB_top_prep_identical_pct
+Modern,4960,1008,745,69,181,13,151,84.2,82.7,8.6,67.6
+Mikra,4094,684,477,64,128,15,101,83.2,76.8,31.6,44.2

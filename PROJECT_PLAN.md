@@ -16,8 +16,8 @@
 | **Phase 3:** Automated Parsing with DictaBERT | §3 | ✅ Completed | All 16 shards parsed & verified (108,204 sents / 2,404,191 tokens / 35.34 MB ZSTD Parquet) |
 | **Phase 4:** Diachronic & Genre Corpus Statistics | §4 | ✅ Completed | 9 CSV tables (`results/tables/phase4_*.csv`), 7 figures (`fig4_1..7`), [phase4_corpus_statistics.md](report/phase4_corpus_statistics.md) |
 | **Phase 5:** Testing Doron & Dubnov's Central Claims | §5 | ✅ Completed | 40,567 occurrences extracted; Stage 1 (Mikra) & Stage 2 (5 periods + 6 MH genres) evaluation, 8 CSVs, 4 figures, [phase5_doron_dubnov_evaluation.md](report/phase5_doron_dubnov_evaluation.md) |
-| **Phase 6:** Expanding Scope to All Verbs | §6 | ⬜ Not Started | Full-corpus verb classification & characterization of new alternating verbs |
-| **Phase 7:** Supervised Verb Classification | §7 | ⬜ Not Started | Multi-feature & word2vec classifiers, 10-fold CV benchmarks, ablation analysis |
+| **Phase 6:** Expanding Scope to All Verbs | §6 | ✅ Completed | Full classification of 1,008 Modern & 684 Mikra verbs (`phase6_expanded_verbs_*.csv`), 2 figures, [phase6_scope_expansion.md](report/phase6_scope_expansion.md) |
+| **Phase 7:** Supervised Verb Classification | §7 | ✅ Completed | 10-fold CV across 11 feature sets × 7 classifiers × 4 benchmarks (6 CSVs, 3 figures, [phase7_verb_classifiers.md](report/phase7_verb_classifiers.md)) |
 | **Phase 8:** LLM & AI Tool Integration | §8 | ⬜ Not Started | DictaLM / LLM integration for semantic role disambiguation, discovery & baseline |
 | **Phase 9:** Personal Initiative (Research Extensions) | §11 | ⬜ Not Started | 1–2 deep, data-driven extensions beyond the spec |
 | **Phase 10:** Final Report & Submission Package | §9, §10 | ⬜ Not Started | Polished report, curated datasets, reproducible codebase |
@@ -188,43 +188,34 @@ Built `src/stats/compute_stats.py` and `src/stats/plot_stats.py` and generated f
 ---
 
 ### Phase 6: Expanding the Scope Beyond Locative Verbs (§6)
-- [ ] Choose primary target corpus for full-verb expansion (recommended: **Modern Hebrew** — e.g., News + Literature, or both **Modern Hebrew** and **Tanakh** for contrast).
-- [ ] Filter all verbs in the target corpus meeting a minimum frequency threshold (e.g., ≥20 ditransitive/PP-taking occurrences) to ensure reliable frame estimation.
-- [ ] Automatically classify *all* eligible verbs into the paper's syntactic categories (`Frame A`, `Frame B`, `Alternating A/B`, and `Non-locative / Other`).
-- [ ] Detect **newly discovered alternating verbs** (verbs outside Doron & Dubnov's 177 list that appear in both Frame A and Frame B, especially with identical prepositions `ב-` or `מן/מ-`).
-- [ ] Check whether Modern Hebrew manner-of-motion/contact innovations predicted in Doron & Dubnov §8.1 (`שפשף`, `ניגב`, `קרצף`, `צחצח`, `הבריש`, `טאטא`, `מירק`, `גירף`, `זיקק`, `עיסה`, etc.) emerge automatically from the data!
-- [ ] Linguistically characterize the newly discovered alternating verbs:
-  - [ ] Semantic domains (manner-of-motion/surface contact, communication/information transfer, loading/covering, metaphorical locatives, etc.).
-  - [ ] Morphological templates (binyan distribution).
-  - [ ] Preposition identity behavior (`ב-`, `מן`, or other prepositions like `על`/`ל-`).
+- [x] Selected **Modern Hebrew** (all 7 shards, 30,000 sentences, 4,960 unique verbs) as primary target corpus + **Mikra (Tanakh)** (23,204 verses, 4,094 unique verbs) for contrast via `src/locative/expand_scope.py`.
+- [x] Filtered to all eligible verbs ($\text{freq} \ge 10$: **1,008 Modern**, **684 Mikra**) and classified every verb into `Non_Locative_Other`, `A`, `A/B`, or `B` (`data/curated/phase6_expanded_verbs_modern.csv`, `phase6_expanded_verbs_mikra.csv`, `fig6_1`).
+- [x] Detected **newly discovered alternating verbs** outside Doron & Dubnov's 177-verb list (`151` Modern / `46` high-density $\ge 15\%$ ditransitive rate, `fig6_2`, `phase6_new_alternating_modern_top50.csv`, `phase6_new_alternating_examples.csv`).
+- [x] Checked Doron & Dubnov §8.1 Modern Hebrew innovations (`phase6_dd81_mh_innovations_check.csv`): manner-of-motion locatives **`משך`** (`לתוך`), **`גרר`** (`אל`), **`גלגל`** (`על`) all emerge cleanly as Frame A verbs with directional prepositions; domestic surface-contact verbs (`שפשף`, `ניגב`, `קרצף`, etc.) are rare (0–1 hits) in formal/mixed genres.
+- [x] Linguistically characterized discovered verbs (`report/phase6_scope_expansion.md`):
+  - [x] Five core non-D&D alternating families: symmetric exchange (`החליף` with `ב-`), liberation/exemption (`שחרר` with `מן` in BOTH frames!), insertion/integration (`הכניס`, `שילב`), distribution/mobilization (`חילק`, `גייס`, `הפחית`), and institutional attribution (`הורשע`, `מאשים`).
+  - [x] Binyan correlation independently extends beyond D&D-177: **66.7%** of newly discovered Modern Frame B verbs are *Pi'el*.
+  - [x] Documented Preposition Identity (`84.2%` shared `ב-`/`מן` among new Modern A/B) AND the polysemous manner/instrument `ב-` adjunct distractor phenomenon (`בצורה`, `באופן`, `במהירות`), empirically reinforcing Doron & Dubnov fn. 7.
 
 ---
 
 ### Phase 7: Building & Evaluating Verb Classifiers (§7)
-- [ ] Construct the labeled verb classification dataset(s):
-  - [ ] **Dataset 1 (Gold BH Benchmark):** Doron & Dubnov's 177 verbs labeled `{A, B, A/B}` (also test binary `{A/(B) vs. B}` and `{Alternating vs. Non-alternating}` to analyze class separability).
-  - [ ] **Dataset 2 (Expanded Corpus Dataset):** Larger verb set from §6 (e.g., Modern Hebrew corpus) labeled by category, enabling testing of corpus-dependence and sample-size effects.
-- [ ] Engineer separate feature vector representations per verb (aggregated over corpus occurrences; avoid label leakage!):
-  - [ ] **Feature Set 1 — Lexical:** Context words/lemmas around the verb (window ±3 and argument head lemmas) encoded with TF-IDF / SVD or top-K PMI features.
-  - [ ] **Feature Set 2 — Morphological:** Verb's own morphological feature distribution (binyan, voice/passive, tense, person/number/gender, object clitic rate) + neighboring/argument morphological features (definiteness, construct state, POS, prefixes).
-  - [ ] **Feature Set 3 — Syntactic:** Dependency tree paths centered on the verb as root (subcategorization frames, `deprel` + preposition combinations, valency, depth, child POS/deprel bigrams).
-  - [ ] **Feature Set 4 — Combined Feature Sets:** `Lex + Morph`, `Lex + Synt`, `Morph + Synt`, and `All Combined`.
-  - [ ] **Feature Set 5 — Word2Vec Embeddings:** Obtain Dicta's Hebrew word2vec embeddings for each verb (plus fallback/comparison with corpus-trained word2vec if needed for archaic BH lemmas missing from Modern word2vec).
-- [ ] Train and compare multiple classifier families on every feature set:
-  - [ ] Logistic Regression (L2 regularized, class-weighted)
-  - [ ] Support Vector Machine (Linear & RBF kernels)
-  - [ ] Random Forest
-  - [ ] Gradient Boosting (XGBoost / LightGBM / HistGradientBoosting)
-  - [ ] Multi-Layer Perceptron (MLP)
-  - [ ] Majority-class / Stratified Dummy Baseline (for sanity reference)
-- [ ] Run **10-fold Stratified Cross-Validation** for every `(Feature Set × Classifier)` pair (ensure scaling/TF-IDF/SVD fit *inside* each CV fold to prevent data leakage!).
-- [ ] Record **Accuracy, Precision, Recall, and F-Measure (Macro-F1 & Weighted-F1)** + per-class scores and confusion matrices.
-- [ ] Conduct thorough analysis of results:
-  - [ ] Feature ablation: Which feature families are sufficient vs. redundant? Does combining features beat individual sets?
-  - [ ] Compare engineered linguistic features vs. static word2vec embeddings.
-  - [ ] Class-level analysis: Which class (`A`, `B`, `A/B`) is hardest to classify and why?
-  - [ ] Corpus/period sensitivity: Does training/extracting features from Modern Hebrew vs. Biblical Hebrew change classifier performance?
-  - [ ] Feature importance inspection (SHAP / linear weights / RF importances) — link top predictive features back to Doron & Dubnov's linguistic theory.
+- [x] Constructed labeled verb classification datasets via `src/classifiers/build_features.py`:
+  - [x] **Dataset 1 (Gold BH Benchmark):** Doron & Dubnov verbs across **3 corpus scopes** (`dd177_all_periods` $N=158$, `dd177_mikra_only` $N=142$, `dd177_modern_only` $N=112$) evaluated on both **3-class (`A / A-B / B`)** and **binary cluster (`A/(B) vs B`)**.
+  - [x] **Dataset 2 (Expanded Modern Corpus):** Phase 6 expanded Modern Hebrew lexicon (`expanded_modern_all`, $N=1,008$, 4-class `Non_Locative / A / A-B / B`).
+- [x] Engineered 11 feature vector representations per verb (strictly leak-free inside each CV fold):
+  - [x] **Lexical:** Window `±3` + child lemmas (TF-IDF).
+  - [x] **Morphological:** Verb's own morphological profile (binyan, passive rate, tense, person, gender, number, suffixes, prefixes) + neighbors' morphological profile (`POS`, definiteness, possessive suffix, `obj`/`obl` definiteness ratios).
+  - [x] **Syntactic:** Dependency tree paths rooted at verb (subcat frames, `dep_func|POS`, `obl+preposition` paths, 2-hop downward paths, valency, subtree depth, SV order rate).
+  - [x] **Combined Feature Sets:** `Lex+Morph`, `Lex+Synt`, `Morph+Synt`, `All_Linguistic`, `All_Ling+W2V`, `All_Ling+DictaBERT`.
+  - [x] **Word2Vec & DictaBERT Embeddings:** Trained 100-d Skip-Gram Word2Vec on all 2.4M lemmatized corpus tokens (`models/hebrew_lemma_w2v.model`, vocab `26,228`, `0%` OOV on Modern / `6.3%` on D&D-177) + extracted official 312-d pretrained `DictaBERT` embeddings (`0%` OOV).
+- [x] Trained & evaluated **7 classifier families** (`Dummy_Majority`, `LogReg`, `LinearSVM`, `RBF_SVM`, `RandomForest`, `HistGradBoost`, `MLP`) across all 11 feature sets using **leak-free 10-fold Stratified Cross-Validation** (`src/classifiers/train_eval_classifiers.py` -> 6 CSV tables, 3 figures `fig7_1..3`).
+- [x] Completed deep error, corpus-dependence, verb-class, and feature-importance analysis (`report/phase7_verb_classifiers.md`):
+  - [x] Benchmark A (D&D-177 3-class): **`Syntactic + RBF_SVM`** achieves best Macro-$F_1 = \mathbf{52.12\%}$ (`56.96%` Acc, `57.20%` Weighted-$F_1$, +28.4 pts over majority baseline); **`Morph+Synt + RandomForest`** achieves `58.23%` Acc / `57.26%` Weighted-$F_1$.
+  - [x] Benchmark B (Corpus dependence): Pooling All 5 periods (`52.1%`) > Mikra-only (`48.3%`) > Modern-only (`46.5%`), with `Morphological` most corpus-invariant.
+  - [x] Benchmark C (`A/(B)` vs `B`): **`All_Ling+W2V`** hits **`65.03%` Macro-$F_1$** and **`All_Ling+DictaBERT`** hits **`82.28%` Accuracy / `80.36%` Weighted-$F_1$**.
+  - [x] Benchmark D (Expanded Modern $N=1,008$ 4-class): **`Syntactic + LinearSVM`** hits **`83.23%` Accuracy / `82.32%` Weighted-$F_1$ / `50.04%` Macro-$F_1$**.
+  - [x] Per-class & feature importance: `A/B` relies critically on `Syntactic` paths (`56.3%` $F_1$), `B` relies on `Morph + W2V` (`52.6%` $F_1$), and top features (`has_ditrans_rate`, `obj:INDEF`, `obl_def_ratio`, `obl_p:ב`) independently validate Doron & Dubnov's theory!
 
 ---
 
@@ -304,3 +295,5 @@ Design and execute concrete, empirically evaluated uses of Dicta's LLMs ([DictaB
 | 2026-11-28 | Phase 3 | Completed full Balanced Stratified Parse across all 16 shards (**108,204 sentences**, **2,404,191 tokens**, 35.34 MB ZSTD Parquet, 99.982% single-root MST trees; `results/tables/phase3_parse_manifest.csv`). Fixed a critical memory/speed bottleneck in local `BertForJointParsing.py` (`torch.argsort(..., descending=True)[..., :topk]` over 128k vocab -> `torch.topk(..., k=topk).indices`, 100% equivalent) + dynamic word-budget batching (`max_words_per_batch=512`), boosting long-sentence speed >1,000x (30 min -> 1.75s per 32 long sents; up to 107 sent/s on Modern shards). Early domain-shift finding: `[BLANK]` lemma rate drops monotonically from 7.94% (Mikra) -> 5.45% (Haskala) -> ~5.1% (Medieval) -> ~4.9% (Hazal) -> 1.41–3.58% (Modern). |
 | 2026-12-02 | Phase 4 | Completed full §4 statistical analysis (`src/stats/compute_stats.py`, `src/stats/plot_stats.py` -> 9 CSVs, 7 300-DPI figures, `report/phase4_corpus_statistics.md`). Key empirical findings: (1) Word order flips cleanly from VSO (`Mikra 35.4% SV`) to SVO (`Modern 73.3% SV`, `Blogs 79.4%`); (2) Hypotaxis/Parataxis rises from `0.439` (`Mikra`) to `1.240` (`Modern`), with `Medieval` peaking in raw (`7.00`) AND length-normalized tree depth (`1.486`) & MDD (`4.67`); (3) Synthetic -> Analytic shift: noun possessive suffixes drop `18.2%` -> `5.3%` while `של` jumps 90x (`2.5` -> `223.1/10k`) and `ש-` jumps 20x in Hazal (`26.5` -> `516/10k`); (4) Jaccard overlap confirms Haskalah Biblical purism (`Mikra–Haskala 0.406` > `Mikra–Hazal 0.363`); (5) `ב-` is the #1 preposition in all 5 periods (`479–664/10k`) and DictaBERT does not emit `nsubj:pass`/`iobj` (critical for Phase 5). |
 | 2026-12-02 | Phase 5 | Completed §5 Stage 1 (Tanakh) & Stage 2 (all 5 periods + 6 Modern genres) via `verb_matcher.py`, `extract_frames.py`, and `analyze_phase5.py` (**40,567 matched DD verb occurrences**, 10,856 unsupervised noun Location-ness priors, 8 CSV tables, 4 figures, `report/phase5_doron_dubnov_evaluation.md`). Key results: (1) Preposition Identity strongly confirmed across 3,000 years (`69.2%` Mikra -> `81.1%` Hazal -> `80.0%` Medieval -> `84.3%` Haskala -> **`83.7%` auto / `85.7%` gold A/B** in Modern, `85.4%` putting `ב-` identity); (2) D&D §8.2 strongly confirmed — when BH gold `A/B` verbs lose alternation in Modern Hebrew, **`11/12` (`91.7%`) collapse to Frame A**, and **`93.4%` (`85/91`)** of surviving BH `A/(B)` verbs remain in the `A/(B)` cluster; (3) Stage 1 Tanakh unsupervised syntax+distributional classification achieves `43.0%` 3-class accuracy (`78.5%` 2-cluster `A/(B)` vs `B`, `84.3%` in Modern) and independently replicates D&D's binyan proportions (Auto Class A: `42.3%` Hif'il vs Gold `42.7%`). Exported 150-sentence ditransitive audit sample for Phase 8 LLM evaluation. |
+| 2026-12-02 | Phase 6 | Completed §6 full-corpus scope expansion (`src/locative/expand_scope.py` -> `phase6_expanded_verbs_modern.csv` [1,008 eligible verbs] & `phase6_expanded_verbs_mikra.csv` [684 eligible verbs], 4 tables, 2 figures, `report/phase6_scope_expansion.md`). Key findings: (1) Full verb-space distribution is remarkably stable across 3,000 years (~70–74% Non-Locative, 7–9% A, 18–19% A/B, 1–2% B); (2) Discovered 151 non-D&D Modern A/B candidates (46 high-density ditransitive >=15%), including symmetric exchange (`החליף` w/ `ב-`), institutional removal (`שחרר` w/ `מן` in BOTH frames), insertion/integration (`הכניס`, `שילב`), distribution (`חילק`, `גייס`), and legal attribution (`הורשע`, `מאשים`); (3) New Modern Frame B verbs are 66.7% *Pi'el*, independently extending D&D's morphological claim; (4) D&D §8.1 manner-of-motion verbs `משך` (`לתוך`), `גרר` (`אל`), `גלגל` (`על`) emerge as directional Frame A verbs; (5) Documented polysemous manner/instrument `ב-` adjuncts (`בצורה`, `באופן`, `במהירות`) as false Frame B distractors, empirically reinforcing D&D fn. 7. |
+| 2026-12-02 | Phase 7 | Completed §7 supervised verb classification (`build_features.py`, `train_eval_classifiers.py` -> 6 CSVs, 3 figures, `report/phase7_verb_classifiers.md`, `models/hebrew_lemma_w2v.model`). Trained 100-d Skip-Gram Word2Vec on all 2.4M tokens (`26,228` vocab) + extracted 312-d official DictaBERT embeddings, evaluated 11 feature sets × 7 classifiers with leak-free 10-fold Stratified CV across 4 benchmarks. Key results: (1) D&D-177 3-class: **`Syntactic + RBF_SVM`** wins Macro-F1 (**`52.12%`**, +28.4 pts above majority baseline; `56.96%` Acc), **`Morph+Synt + RF`** hits `58.23%` Acc / `57.26%` Weighted-F1, beating `DictaBERT` (`42.4%`) and `Word2Vec` (`40.4%`); (2) Class-specificity: `A/B` relies critically on `Syntactic` paths (`56.3%` F1 vs `26.2%` DictaBERT), while `B` jumps to **`52.6%` F1** with `All_Ling+W2V`; (3) Binary `A/(B)` vs `B`: `All_Ling+W2V` hits **`65.03%` Macro-F1** and `All_Ling+DictaBERT` hits **`82.28%` Accuracy**; (4) Expanded Modern ($N=1,008$, 4-class): `Syntactic + LinearSVM` hits **`83.23%` Accuracy / `82.32%` Weighted-F1**; (5) Top features (`has_ditrans_rate`, `obj:INDEF`, `obl_def_ratio`, `obl_p:ב`) independently rediscover D&D's definiteness asymmetry & Locatum-incorporation rules. |

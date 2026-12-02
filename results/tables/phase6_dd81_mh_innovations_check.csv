@@ -1,0 +1,7 @@
+﻿verb_lemma,binyan_est,in_dd_177,in_dd81_innov,n_total,n_ditrans,ditrans_rate,n_di_frame_a,n_di_frame_b,n_all_frame_a,n_all_frame_b,p_frame_b,category,top_prep_a,top_prep_b,preps_a_top3,preps_b_top3,has_both_pp,top_prep_identical,shared_b,shared_min,shared_sym_prep,shared_any_prep,top_obj_a,top_obl_a,top_obj_b,top_obl_b
+משך,Pa'al,False,True,14,4,0.286,3,0,4,0,0.0,A,לתוך,,לתוך:1;אל:1;ב:1,,False,False,False,False,False,False,"כסף,את,משקפיים","מערכה,אל,בה",,
+גרר,Pa'al,False,True,13,5,0.385,5,0,5,0,0.0,A,אל,,אל:3;על:1;מן:1,,False,False,False,False,False,False,"את,קרעי,גופה","מכונית,פנים,סיפון",,
+גלגל,Pi'el(quad),False,True,8,3,0.375,2,0,2,0,0.0,A,על,,על:1;ב:1,,False,False,False,False,False,False,"אשמה,כדור","מישהו,יד",,
+עיסה,Pi'el,False,True,1,0,0.0,0,0,0,0,,Non_Locative_Other,,,,,False,False,False,False,False,False,,,,
+דחף,Pa'al,False,True,1,1,1.0,1,0,1,0,0.0,Non_Locative_Other,בין,,בין:1,,False,False,False,False,False,False,רגל,דלת,,
+ניער,Pi'el,False,True,1,0,0.0,0,0,1,0,0.0,Non_Locative_Other,,,,,False,False,False,False,False,False,אבק,,,
