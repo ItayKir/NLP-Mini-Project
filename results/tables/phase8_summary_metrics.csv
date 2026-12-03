@@ -1,0 +1,4 @@
+﻿task,n_items,accuracy_pct,macro_f1_pct,notes
+Task1_FrameDisambig_NonAlt,40,22.5,26.47,Phase5 heuristic consistency on same 40 sents = 47.5%
+Task2_VerbClass_3Class,60,23.33,18.67,DictaLM-3.0-1.7B-Instruct few-shot on balanced 60 D&D verbs (20/20/20)
+Task3_MinimalPairs_DistractorReject,25,100.0,0.0,accuracy_pct = distractor rejection rate; macro_f1_pct = D&D §8.1 innovation recognition rate

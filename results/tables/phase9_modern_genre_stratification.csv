@@ -1,0 +1,8 @@
+﻿subcorpus,register,n_tokens,n_verbs,n_dd_occ,dd_per_10k_tok,n_ditrans,ditrans_rate_pct,n_frame_a,n_frame_b,frame_a_share_pct,n_alt_verbs_in_genre,prep_identity_pct,ditrans_prep_b_pct,ditrans_prep_min_pct,manner_any_dir_pct,manner_complex_sat_pct,manner_complex_per_10k_verbs
+kneset,Formal,96425,11748,1094,113.46,163,14.9,106,35,75.18,14,78.57,49.08,22.7,0.0,0.0,0.0
+medical,Formal,73393,9004,684,93.2,71,10.38,45,16,73.77,7,14.29,56.34,19.72,0.0,0.0,0.0
+news,Formal,109594,12337,1137,103.75,210,18.47,130,51,71.82,22,86.36,59.05,18.57,19.23,17.95,11.35
+literary_original,Literary,50746,6074,571,112.52,133,23.29,89,26,77.39,13,76.92,51.88,22.56,13.64,4.55,3.29
+literary_translated,Literary,43474,6082,528,121.45,119,22.54,87,24,78.38,7,57.14,50.42,26.89,22.35,15.29,21.37
+blogs,Informal_Web,70423,10952,612,86.9,108,17.65,63,26,70.79,10,80.0,50.93,26.85,4.49,4.49,3.65
+tapuz,Informal_Web,95019,10092,772,81.25,114,14.77,69,26,72.63,12,66.67,60.53,14.04,1.61,1.61,0.99
