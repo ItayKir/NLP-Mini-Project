@@ -20,7 +20,7 @@
 | **Phase 7:** Supervised Verb Classification | §7 | ✅ Completed | 10-fold CV across 11 feature sets × 7 classifiers × 4 benchmarks (6 CSVs, 3 figures, [phase7_verb_classifiers.md](report/phase7_verb_classifiers.md)) |
 | **Phase 8:** LLM & AI Tool Integration | §8 | ✅ Completed | Local `DictaLM-3.0-1.7B-Instruct` (Tasks 1–3) + Contextualized `DictaBERT` (Task 4: new best **52.96% Macro-F1 / 62.66% Acc**), 5 CSVs, `fig8_1`, [phase8_llm_integration.md](report/phase8_llm_integration.md) |
 | **Phase 9:** Personal Initiative (Research Extensions) | §11 | ✅ Completed | 3 empirical studies (Talmy shift $p=0.0006$, 7-genre Modern stratification + translationese contact test, 15-verb 3,000-yr trajectories), 6 CSVs, `fig9_1..3`, [phase9_personal_initiative.md](report/phase9_personal_initiative.md) |
-| **Phase 10:** Final Report & Submission Package | §9, §10 | ⬜ Not Started | Polished report, curated datasets, reproducible codebase |
+| **Phase 10:** Final Report & Submission Package | §9, §10 | ✅ Completed | [FINAL_REPORT.pdf](report/FINAL_REPORT.pdf) (17 pp., 12 embedded figures, 38 refs), [FINAL_REPORT.md](report/FINAL_REPORT.md), [report_export.py](src/report_export.py), updated [README.md](README.md) |
 
 *Status legend:* `⬜ Not Started` · `🟨 In Progress` · `✅ Completed` · `⛔ Blocked`
 
@@ -249,23 +249,23 @@ Design and execute concrete, empirically evaluated uses of Dicta's LLMs ([DictaB
 ### Phase 10: Final Report & Submission Package (§9 & §10)
 
 #### Final Summary Report (§9)
-- [ ] **Section 1 — Introduction & Research Questions:** Motivation, problem statement, overview of methodology.
-- [ ] **Section 2 — Literature Review:** Doron & Dubnov (2017) summary; 5 historical strata of Hebrew (with full scholarly citations); ML classification & evaluation metrics.
-- [ ] **Section 3 — Corpora & Processing Pipeline:** Description of all 5 corpora + MH genres, preprocessing, DictaBERT parsing pipeline, and domain-shift notes.
-- [ ] **Section 4 — Corpus Statistical Analysis (§4):** Comprehensive tables, figures, tree-depth interpretation, and diachronic/genre linguistic insights.
-- [ ] **Section 5 — Empirical Evaluation of Doron & Dubnov (§5):** BH replication results, cross-period findings, Preposition Identity verification, and comparison to paper claims.
-- [ ] **Section 6 — Scope Expansion (§6):** Classification of all corpus verbs and linguistic characterization of newly discovered alternating verbs.
-- [ ] **Section 7 — Verb Classification Experiments (§7):** Feature engineering, 10-fold CV results across all feature sets & classifiers, word2vec comparison, error & feature-importance analysis.
-- [ ] **Section 8 — LLM & AI Integration (§8):** Methodology, prompt designs, quantitative evaluation, and qualitative findings.
-- [ ] **Section 9 — Personal Initiative (§11):** Additional research questions, findings, and insights.
-- [ ] **Section 10 — Summary, Conclusions, Limitations & Future Work.**
-- [ ] **References:** Complete, consistent academic bibliography.
+- [x] **Section 1 — Introduction & Research Questions:** Motivation, problem statement, overview of methodology.
+- [x] **Section 2 — Literature Review:** Doron & Dubnov (2017) summary; 5 historical strata of Hebrew (with full scholarly citations); ML classification & evaluation metrics.
+- [x] **Section 3 — Corpora & Processing Pipeline:** Description of all 5 corpora + MH genres, preprocessing, DictaBERT parsing pipeline, and domain-shift notes.
+- [x] **Section 4 — Corpus Statistical Analysis (§4):** Comprehensive tables, figures, tree-depth interpretation, and diachronic/genre linguistic insights.
+- [x] **Section 5 — Empirical Evaluation of Doron & Dubnov (§5):** BH replication results, cross-period findings, Preposition Identity verification, and comparison to paper claims.
+- [x] **Section 6 — Scope Expansion (§6):** Classification of all corpus verbs and linguistic characterization of newly discovered alternating verbs.
+- [x] **Section 7 — Verb Classification Experiments (§7):** Feature engineering, 10-fold CV results across all feature sets & classifiers, word2vec comparison, error & feature-importance analysis.
+- [x] **Section 8 — LLM & AI Integration (§8):** Methodology, prompt designs, quantitative evaluation, and qualitative findings.
+- [x] **Section 9 — Personal Initiative (§11):** Additional research questions, findings, and insights.
+- [x] **Section 10 — Summary, Conclusions, Limitations & Future Work.**
+- [x] **References:** Complete, consistent 38-entry academic bibliography.
 
 #### Submission Package (§10)
-- [ ] Final formatted report (PDF + source).
-- [ ] Curated datasets & result tables (177-verb gold list, summary stats, frame extraction outputs, classifier datasets & metrics).
-- [ ] Clean, commented, reproducible codebase (`src/`, `notebooks/`, `requirements.txt`, updated `README.md` with exact reproduction steps).
-- [ ] Final sanity review against every item in `project.docx.pdf`.
+- [x] Final formatted report: [`report/FINAL_REPORT.pdf`](report/FINAL_REPORT.pdf) (17 pages, 5.90 MB, verified visually page-by-page) + [`report/FINAL_REPORT.md`](report/FINAL_REPORT.md) + [`src/report_export.py`](src/report_export.py).
+- [x] Curated datasets & result tables (177-verb gold list, 40,567-occ frame dataset, 10,856 noun priors, expanded Modern/Mikra lexicons, 43 CSV tables, 20 300-DPI figures).
+- [x] Clean, commented, reproducible codebase (`src/` — 20 Python scripts across 6 packages, `requirements.txt`, updated [`README.md`](README.md) with exact reproduction steps).
+- [x] Final sanity review against every item in `project.docx.pdf` (§1–§11).
 
 ---
 
@@ -300,3 +300,4 @@ Design and execute concrete, empirically evaluated uses of Dicta's LLMs ([DictaB
 | 2026-12-02 | Phase 7 | Completed §7 supervised verb classification (`build_features.py`, `train_eval_classifiers.py` -> 6 CSVs, 3 figures, `report/phase7_verb_classifiers.md`, `models/hebrew_lemma_w2v.model`). Trained 100-d Skip-Gram Word2Vec on all 2.4M tokens (`26,228` vocab) + extracted 312-d official DictaBERT embeddings, evaluated 11 feature sets × 7 classifiers with leak-free 10-fold Stratified CV across 4 benchmarks. Key results: (1) D&D-177 3-class: **`Syntactic + RBF_SVM`** wins Macro-F1 (**`52.12%`**, +28.4 pts above majority baseline; `56.96%` Acc), **`Morph+Synt + RF`** hits `58.23%` Acc / `57.26%` Weighted-F1, beating `DictaBERT` (`42.4%`) and `Word2Vec` (`40.4%`); (2) Class-specificity: `A/B` relies critically on `Syntactic` paths (`56.3%` F1 vs `26.2%` DictaBERT), while `B` jumps to **`52.6%` F1** with `All_Ling+W2V`; (3) Binary `A/(B)` vs `B`: `All_Ling+W2V` hits **`65.03%` Macro-F1** and `All_Ling+DictaBERT` hits **`82.28%` Accuracy**; (4) Expanded Modern ($N=1,008$, 4-class): `Syntactic + LinearSVM` hits **`83.23%` Accuracy / `82.32%` Weighted-F1**; (5) Top features (`has_ditrans_rate`, `obj:INDEF`, `obl_def_ratio`, `obl_p:ב`) independently rediscover D&D's definiteness asymmetry & Locatum-incorporation rules. |
 | 2026-12-03 | Phase 8 | Completed §8 Dicta LLM & Contextual Representation integration (`contextual_dictabert_eval.py`, `download_dictalm.py`, `run_dictalm_experiments.py` -> 5 CSVs, `fig8_1`, `report/phase8_llm_integration.md`). Key findings: (1) **Task 4 (`Contextual_DictaBERT`, 5,139 verb tokens across 158 D&D verbs)** jumps **+9.7 pts Macro-F1** over static DictaBERT (`42.42% -> 52.11%`, `60.76%` Acc w/ RF); fusing **`All_Ling + Contextual_DictaBERT`** sets a **new all-time project record: `52.96%` Macro-F1 (`LogReg`) and `62.66%` Accuracy / `60.79%` Weighted-F1 (`RandomForest`)**; (2) **Tasks 1–3 (`DictaLM-3.0-1.7B-Instruct`, local `bfloat16` CPU)** reveal a sharp architectural divide: despite 100% format compliance and strong semantic homograph/idiom filtering (catching `קרה` *happen*, `צפה` *watch* vs. culinary `ציפה` *coat*, `ישב` *sit*, `מצא חן`, `שים לב` in Task 1, and rejecting 5/5 manner-`ב-` distractors + verifying `החליף` in Task 3), the 1.7B generative LLM fails fine-grained metalinguistic syntax classification (`23.3%` Acc / `18.7%` Macro-F1 in Task 2; 0/60 `Frame_A` and 0/60 `Class B`) due to symbol inversion, conflating active/passive voice with locative alternation (`10/10` *Hif'il* Gold A -> `A/B`), and reading *מתחלף* literally as lexical synonymy. |
 | 2026-12-03 | Phase 9 | Completed §11 Personal Initiative (`src/locative/phase9_initiatives.py` -> 6 CSVs, `fig9_1..3`, `report/phase9_personal_initiative.md`). Three flagship findings: (1) **Initiative A (Talmy Typological Shift):** Complex directional satellites (`לתוך`/`לעבר`/`לכיוון`/`החוצה`/`דרך` etc.) on Manner-of-Motion verbs double from `4.24%` (`Mikra`) to **`8.52%`** (`Modern`, Cochran–Armitage trend $z=+3.43, p=0.00061$; `Manner_Intrans` triples `2.38% -> 7.38%`, $p=0.0030$), while `Path_Control` *drops* (`4.03% -> 2.65%`, $p=0.00045$), tripling the Manner/Path ratio (`1.05x -> 3.22x`). Direct European-contact test: **`literary_translated` (`15.29%`, `21.37`/10k verbs) exceeds `literary_original` (`4.55%`, `3.29`/10k verbs) by 3.4× in rate / 6.5× in density** (e.g., *"רץ למטה במדרגות"*, *"קפצו דרך הלהבות"*); (2) **Initiative B (7-Genre Modern Stratification):** Frame A dominance is register-invariant (`70.8%–78.4%`), Preposition Identity holds across registers (`86.4%` news, `80.0%` blogs, `78.6%` kneset, `76.9%` lit. orig.) with a translationese dip (`57.1%` in `literary_translated`); (3) **Initiative C (15-Verb 3,000-Yr Trajectories):** Core Class `A` stays locked at `71%–100%` Frame A across 3,000 years, `מלא` shifts +19.4 pts toward Frame A (`41.7% -> 61.1%`), and Gold `B` `כסה` (*cover*) crystallizes monotonically into pure Frame B (`80% -> 56% -> 60% -> 44% -> 20%` Frame A, **−60.0 pts**). |
+| 2026-12-03 | Phase 10 | Completed §9 & §10 Final Report & Submission Package. Assembled publication-grade `report/FINAL_REPORT.md` integrating all 10 sections + 38 scholarly references + 12 embedded 300-DPI figures, built zero-dependency `src/report_export.py` (Markdown -> Academic Print HTML -> Headless Chrome PDF) rendering clean 17-page `report/FINAL_REPORT.pdf` (5.90 MB, verified visually page-by-page with zero markdown/LaTeX artifacts and native Hebrew RTL rendering), updated `README.md` with full repository map & reproduction steps, and completed full audit against `project.docx.pdf` §1–§11. **ALL 11 PHASES (0–10) COMPLETE!** |
