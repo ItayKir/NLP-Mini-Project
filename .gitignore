@@ -22,8 +22,12 @@ models/
 *.safetensors
 *.model
 
+
 # OS / IDE files
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+
+
+PROJECT_PLAN.md
