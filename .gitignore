@@ -13,7 +13,7 @@ __pycache__/
 # Large data & model caches (keep data/curated/ tracked)
 data/raw/
 data/processed/
-data/parsed/
+#data/parsed/
 models/
 .cache/
 *.bin
